@@ -1,1 +1,2 @@
-Welcome to the one-room-mate wiki!
+# 원룸메이트(one-room-mate)
+1인 원룸 가구를 위한 대여 사업 서비스 토이프로젝트입니다.
